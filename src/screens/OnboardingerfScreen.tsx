@@ -508,7 +508,7 @@ const styles = StyleSheet.create({
     borderColor: '#165F12',
     alignItems: 'center',
     justifyContent: 'center',
-    marginBottom: -80,
+    marginBottom: 0,
   },
 
   buttonSmall: {
